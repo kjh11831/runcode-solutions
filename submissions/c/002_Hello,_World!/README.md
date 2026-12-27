@@ -1,6 +1,6 @@
 # 2. Hello, World!
 
-**난이도:** ★
+**난이도:** ★☆☆☆☆
 
 ## 문제
 
@@ -16,7 +16,7 @@ Hello, World!
 #include <stdio.h>
 
 int main(void) {
-    printf("Hello, World!\n");
+    printf("Hello, World!");
     return 0;
 }
 ```
@@ -32,4 +32,4 @@ int main(void)
 }
 ```
 
-_해결일: 2026-09-29_
+_해결일: 2026-12-27_
