@@ -10,7 +10,7 @@ C · Python 문제를 풀면 이곳에 자동으로 쌓입니다.
 
 | 언어 | 번호 | 제목 | 단원 | 난이도 | 해결일 |
 | --- | --- | --- | --- | --- | --- |
-| C | 2 | [Hello, World!](submissions/c/002_Hello,_World!) | C 프로그램의 첫걸음 | ★☆☆☆☆ | 2026-12-27 |
+| C | 2 | [Hello, World!](submissions/c/002_Hello,_World!) | C 프로그램의 첫걸음 | ★☆☆☆☆ | 2026-12-28 |
 | C | 9 | [bool 형과 조건연산자](submissions/c/009_bool_%ED%98%95%EA%B3%BC_%EC%A1%B0%EA%B1%B4%EC%97%B0%EC%82%B0%EC%9E%90) | C 프로그램의 첫걸음 | ★☆☆☆☆ | 2026-12-15 |
 | Python | 7 | [자료형 확인하기 (type 함수)](submissions/python/007_%EC%9E%90%EB%A3%8C%ED%98%95_%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0_(type_%ED%95%A8%EC%88%98)) | 파이썬 프로그램의 첫걸음 | ★☆☆☆☆ | 2026-11-21 |
 | Python | 8 | [자료형 변환하기 (int, float, str)](submissions/python/008_%EC%9E%90%EB%A3%8C%ED%98%95_%EB%B3%80%ED%99%98%ED%95%98%EA%B8%B0_(int,_float,_str)) | 파이썬 프로그램의 첫걸음 | ★☆☆☆☆ | 2026-11-19 |
